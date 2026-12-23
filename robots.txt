@@ -9,4 +9,4 @@ Disallow: /web/my-account.php
 Disallow: /web/setting.php
 Disallow: /web/update-profile.php
 
-Sitemap: https://YOUR-DOMAIN.com/sitemap.php
+Sitemap: https://trendaura.payasguest.com/web/sitemap.php
